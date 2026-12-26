@@ -67,6 +67,7 @@ node_modules/
 
 # Recordings & social exports
 x-post/
+tiktok/
 *.mov
 *.mp4
 .DS_Store

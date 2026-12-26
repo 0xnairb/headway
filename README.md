@@ -8,7 +8,7 @@ A photoreal three-lane 3D rail runner for the browser (Three.js) that ships as *
 
 ## Built in 1 Prompt
 
-Created from a single prompt (`"make a hyper realistic subway surfers game"`) using **Claude Code Opus 5.6 Max** on [Flowith](https://flowith.io/).
+Created from a single prompt (`"make a hyper realistic subway surfers game"`) using **Claude Code Opus 5.6 Max**.
 
 ## Highlights
 
